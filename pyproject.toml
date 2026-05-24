@@ -1,0 +1,69 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "title-fx"
+dynamic = ["version"]
+description = "44 cinematic title effects plus 15 stubs for v0.2 3D. Composes text-fx + optional cut-fx."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Trollfabriken AITrix AB", email = "dev@trollfabriken.se" }]
+keywords = ["titles", "lower-thirds", "end-credits", "video", "motion-graphics", "animation", "ffmpeg", "cinematic"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+    "pydantic >= 2.5",
+    "text-fx-engine >= 0.1",
+    "Pillow >= 10.0",
+    "numpy >= 1.24",
+    "opencv-python-headless >= 4.8",
+    "ffmpeg-python >= 0.2",
+    "pyyaml >= 6.0",
+]
+
+[project.optional-dependencies]
+cuts = ["cut-fx >= 0.1"]
+masks = ["rembg >= 2.0"]
+blender = []
+all = ["title-fx[cuts]"]
+dev = ["pytest >= 7", "pytest-cov >= 4", "ruff >= 0.4", "build"]
+
+[project.scripts]
+title-fx = "title_fx.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/tomastimelock/title-fx"
+Issues = "https://github.com/tomastimelock/title-fx/issues"
+
+[tool.hatch.version]
+source = "regex"
+path = "src/title_fx/__init__.py"
+pattern = '__version__ = "(?P<version>[^"]+)"'
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/title_fx"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/title_fx/data/title_catalog.json" = "title_fx/data/title_catalog.json"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=title_fx --cov-report=term-missing"

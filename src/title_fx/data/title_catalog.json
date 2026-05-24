@@ -1,0 +1,558 @@
+{
+  "schema_version": "1.0",
+  "package": "title-fx",
+  "transition_count": 59,
+  "categories": [
+    "cinematic_trailer",
+    "typographic_layout",
+    "advanced_3d"
+  ],
+  "transitions": [
+    {
+      "name": "Trailer Gold Title",
+      "slug": "trailer_gold_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Large metallic gold title with cinematic glow.",
+      "implementation_note": "Use text masks, gradient fill, bevel via blurred masks, particles."
+    },
+    {
+      "name": "Epic Stone Title",
+      "slug": "epic_stone_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Heavy stone-textured title with cracks.",
+      "implementation_note": "Mask stone texture into text; add displacement/crack overlays."
+    },
+    {
+      "name": "Metal Bevel Title",
+      "slug": "metal_bevel_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Chrome or steel beveled title.",
+      "implementation_note": "Use gradient maps and edge highlights; for real bevel use Blender text mesh."
+    },
+    {
+      "name": "Fire Ember Title",
+      "slug": "fire_ember_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Title glows with embers and heat.",
+      "implementation_note": "Composite warm glow, particle sparks, noise displacement."
+    },
+    {
+      "name": "Smoke Title",
+      "slug": "smoke_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Title appears through cinematic smoke.",
+      "implementation_note": "Composite smoke footage/mattes; animate alpha and blur."
+    },
+    {
+      "name": "Dust Reveal Title",
+      "slug": "dust_reveal_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Trailer title revealed by drifting dust.",
+      "implementation_note": "Particle noise layers and dust matte reveal."
+    },
+    {
+      "name": "Light Ray Title",
+      "slug": "light_ray_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Volumetric rays behind text.",
+      "implementation_note": "Generate radial blurred streaks from text/background highlights."
+    },
+    {
+      "name": "Lens Flare Title",
+      "slug": "lens_flare_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Title appears with horizontal anamorphic flare.",
+      "implementation_note": "Overlay blurred horizontal streaks and flare sprites."
+    },
+    {
+      "name": "Anamorphic Flare Sweep",
+      "slug": "anamorphic_flare_sweep",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Light sweep travels across text.",
+      "implementation_note": "Animate bright horizontal gradient over masked text."
+    },
+    {
+      "name": "Cinematic Fade Up",
+      "slug": "cinematic_fade_up",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Slow fade-in with subtle zoom and grain.",
+      "implementation_note": "Scale 100→104%, fade alpha, add film grain."
+    },
+    {
+      "name": "Epic Push In",
+      "slug": "epic_push_in",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Title slowly pushes toward camera.",
+      "implementation_note": "Animate scale/position with depth blur."
+    },
+    {
+      "name": "Hero Title Slam",
+      "slug": "hero_title_slam",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Title slams into center with bass impact.",
+      "implementation_note": "Fast scale-in, motion blur, shake, dust particles."
+    },
+    {
+      "name": "Trailer Flash Cut",
+      "slug": "trailer_flash_cut",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Text appears for very short flash frames.",
+      "implementation_note": "Use 2-8 frame text clips with flash overlays."
+    },
+    {
+      "name": "Dark Prestige Title",
+      "slug": "dark_prestige_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Minimal title over black with subtle glow.",
+      "implementation_note": "Simple serif font, low-opacity glow layer."
+    },
+    {
+      "name": "Horror Scratch Title",
+      "slug": "horror_scratch_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Uneven horror typography with scratches.",
+      "implementation_note": "Use grunge font/mask; jitter, scratches, flicker."
+    },
+    {
+      "name": "Blood Drip Text",
+      "slug": "blood_drip_text",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Letters drip downward.",
+      "implementation_note": "Draw animated drip shapes from text lower edges."
+    },
+    {
+      "name": "Ice Title",
+      "slug": "ice_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Frozen crystalline text.",
+      "implementation_note": "Mask ice texture, add blue-white highlights and cracks."
+    },
+    {
+      "name": "Lava Title",
+      "slug": "lava_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Hot molten text with glowing cracks.",
+      "implementation_note": "Mask lava texture; animate noise/brightness inside text."
+    },
+    {
+      "name": "Space Title",
+      "slug": "space_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Title filled with starfield/nebula.",
+      "implementation_note": "Mask animated star/nebula texture inside text."
+    },
+    {
+      "name": "Superhero Emblem Title",
+      "slug": "superhero_emblem_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Bold title with emblematic bevel and shine.",
+      "implementation_note": "Use thick font, gradient bevel, animated shine sweep."
+    },
+    {
+      "name": "Documentary Lower Third",
+      "slug": "documentary_lower_third",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Clean lower-third title for names/locations.",
+      "implementation_note": "Animate rectangular bars and text slides/fades."
+    },
+    {
+      "name": "News Headline Strap",
+      "slug": "news_headline_strap",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Broadcast-style headline bar.",
+      "implementation_note": "Use rectangles, ticker text, and lower-third safe area."
+    },
+    {
+      "name": "Festival Laurel Title",
+      "slug": "festival_laurel_title",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Film-festival styled text with laurels.",
+      "implementation_note": "Render laurel SVG/PNG plus elegant serif text."
+    },
+    {
+      "name": "Chapter Card",
+      "slug": "chapter_card",
+      "categories": [
+        "cinematic_trailer"
+      ],
+      "description": "Full-screen chapter title card.",
+      "implementation_note": "Text over solid/texture background with fade and minor scale."
+    },
+    {
+      "name": "Stacked Title",
+      "slug": "stacked_title",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Words stacked vertically with alignment.",
+      "implementation_note": "Render each line as separate layer with staggered reveal."
+    },
+    {
+      "name": "Split Typography",
+      "slug": "split_typography",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Large word split around subject area.",
+      "implementation_note": "Use masks or z-order around keyed subject matte."
+    },
+    {
+      "name": "Text Behind Subject",
+      "slug": "text_behind_subject",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Title appears behind a person/object.",
+      "implementation_note": "Requires segmentation mask; composite text between background and subject."
+    },
+    {
+      "name": "Text Around Object",
+      "slug": "text_around_object",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Text wraps or positions around subject.",
+      "implementation_note": "Use object bounding box/segmentation; layout via PIL."
+    },
+    {
+      "name": "Vertical Text",
+      "slug": "vertical_text",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Text arranged vertically.",
+      "implementation_note": "Render chars or rotate text layer 90 degrees."
+    },
+    {
+      "name": "Circular Badge Text",
+      "slug": "circular_badge_text",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Text on circular badge/logo.",
+      "implementation_note": "Use PIL to place characters along circular path."
+    },
+    {
+      "name": "Grid Text",
+      "slug": "grid_text",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Repeating words in a grid pattern.",
+      "implementation_note": "Tile text layers across frame; animate opacity/position."
+    },
+    {
+      "name": "Poster Title Lockup",
+      "slug": "poster_title_lockup",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Structured film-poster title layout.",
+      "implementation_note": "Use deterministic layout JSON with font sizes, spacing, hierarchy."
+    },
+    {
+      "name": "Credit Block",
+      "slug": "credit_block",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Movie poster credit block.",
+      "implementation_note": "Use condensed font, many lines, tight tracking."
+    },
+    {
+      "name": "End Credits Roll",
+      "slug": "end_credits_roll",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Credits scroll upward.",
+      "implementation_note": "Render long text image and animate y-position."
+    },
+    {
+      "name": "Title Crawl",
+      "slug": "title_crawl",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Perspective text crawl like sci-fi intro.",
+      "implementation_note": "Use perspective transform over scrolling text image."
+    },
+    {
+      "name": "Split Screen Labels",
+      "slug": "split_screen_labels",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Labels attached to panels in split-screen.",
+      "implementation_note": "Read panel coordinates from layout JSON; position text overlays."
+    },
+    {
+      "name": "Map Label Text",
+      "slug": "map_label_text",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Animated map labels or place names.",
+      "implementation_note": "Position labels using geographic/projected coordinates."
+    },
+    {
+      "name": "Data Label Overlay",
+      "slug": "data_label_overlay",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Text labels attached to chart elements.",
+      "implementation_note": "Use pandas/matplotlib for chart; animate overlay with MoviePy."
+    },
+    {
+      "name": "Infographic Text",
+      "slug": "infographic_text",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Structured explanatory labels and numbers.",
+      "implementation_note": "Use PIL/SVG-like shapes; animate number counters."
+    },
+    {
+      "name": "Number Counter",
+      "slug": "number_counter",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Numeric value counts up/down.",
+      "implementation_note": "Render changing number per frame; use easing on value."
+    },
+    {
+      "name": "Percentage Counter",
+      "slug": "percentage_counter",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Percentage increments with suffix.",
+      "implementation_note": "Same as counter; format string with % and decimals."
+    },
+    {
+      "name": "Big Quote Title",
+      "slug": "big_quote_title",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Pull quote appears in editorial style.",
+      "implementation_note": "Animate line-by-line reveal, quotation marks, author lower third."
+    },
+    {
+      "name": "Legal Citation Caption",
+      "slug": "legal_citation_caption",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Structured citation/case reference overlay.",
+      "implementation_note": "Use JSON schema fields for court, case no, date; render lower third."
+    },
+    {
+      "name": "Document Stamp Text",
+      "slug": "document_stamp_text",
+      "categories": [
+        "typographic_layout"
+      ],
+      "description": "Stamped label such as APPROVED/DRAFT.",
+      "implementation_note": "Render rotated text with opacity, texture, and noise mask."
+    },
+    {
+      "name": "Extruded 3D Text",
+      "slug": "extruded_3d_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text has real 3D depth.",
+      "implementation_note": "Use Blender Python text objects with extrusion, lights, camera; render frames.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Beveled 3D Text",
+      "slug": "beveled_3d_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text has chamfered edges.",
+      "implementation_note": "Blender text mesh bevel_depth; material and lighting.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "3D Fly Through Text",
+      "slug": "3d_fly_through_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Camera moves through large 3D letters.",
+      "implementation_note": "Blender camera animation through extruded text.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "3D Flip Board",
+      "slug": "3d_flip_board",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text appears on flipping panels.",
+      "implementation_note": "Blender or OpenCV perspective panels; animate rotations.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "3D Cube Text",
+      "slug": "3d_cube_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text printed on rotating cube faces.",
+      "implementation_note": "Blender cube with text textures or MoviePy perspective approximation.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Parallax Title",
+      "slug": "parallax_title",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Multiple text layers move with depth.",
+      "implementation_note": "Assign z-depth scale/parallax factors; animate camera offset.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Depth of Field Title",
+      "slug": "depth_of_field_title",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Foreground/background text with focus pull.",
+      "implementation_note": "Blur layers according to simulated focus distance.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "AR Floating Label",
+      "slug": "ar_floating_label",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text appears attached to tracked scene position.",
+      "implementation_note": "Use OpenCV tracking/feature points; overlay text at tracked coordinates.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Perspective Road Text",
+      "slug": "perspective_road_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text lies on ground plane in perspective.",
+      "implementation_note": "OpenCV homography to map text into plane.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Curved Surface Text",
+      "slug": "curved_surface_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text wraps around cylinder/sphere.",
+      "implementation_note": "Use Blender for geometry or remap text image cylindrically.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Book Page Text",
+      "slug": "book_page_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text sits on flipping page.",
+      "implementation_note": "Mesh/page animation in Blender or approximate with perspective warp.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Glass Refraction Text",
+      "slug": "glass_refraction_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text distorted through glass pane.",
+      "implementation_note": "Use displacement map/refraction shader in Blender or OpenCV warp.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Shadow Catcher Text",
+      "slug": "shadow_catcher_text",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "3D title integrated with real footage shadows.",
+      "implementation_note": "Blender shadow catcher if camera tracked; simpler with blurred masks.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "Camera Tracked Title",
+      "slug": "camera_tracked_title",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Text sticks to real camera movement.",
+      "implementation_note": "Track points with OpenCV or export tracking data from AE/Blender.",
+      "status": "deferred_v0_2"
+    },
+    {
+      "name": "3D Lower Third",
+      "slug": "3d_lower_third",
+      "categories": [
+        "advanced_3d"
+      ],
+      "description": "Lower third with depth and extrusion.",
+      "implementation_note": "Blender render transparent PNG sequence composited over video.",
+      "status": "deferred_v0_2"
+    }
+  ]
+}
